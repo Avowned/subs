@@ -37,6 +37,7 @@ After you open it once, it works **offline**, with no Wi-Fi or data needed.
 | Free trial | Turn on **Free trial** so it's flagged and you remember to cancel |
 | Cancelled something | Turn on **Cancelled / paused**. It stays in your list but doesn't count toward your total |
 | See where your money goes | Tap the **chart** tab |
+| Change the app's color | Chart tab → **Accent color**. Pick one, or tap the rainbow circle for any color |
 
 Everything saves automatically when you tap **Save**.
 
